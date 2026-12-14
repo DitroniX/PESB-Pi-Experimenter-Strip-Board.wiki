@@ -1,3 +1,5 @@
+[Read the project updates](Updates).
+
 Welcome to the PESB-Pi-Experimenter-Strip-Board wiki!
 
 **Overview**
