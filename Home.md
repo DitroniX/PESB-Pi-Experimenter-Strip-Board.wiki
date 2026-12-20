@@ -13,3 +13,7 @@ Welcome to the PESB-Pi-Experimenter-Strip-Board wiki!
 
 **Verticle tracks on bottom, can be cut as/if needed.**
 ![PESB - Pi Experimenter Strip Board](https://github.com/DitroniX/PESB-Pi-Experimenter-Strip-Board/blob/main/Datasheets%20and%20Information/PESB%20Zero%20-%20Btm%20Tracks.png)
+
+## Related board reference
+
+[Board devices and functions](https://github.com/DitroniX/PESB-Pi-Experimenter-Strip-Board/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
