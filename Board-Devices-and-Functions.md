@@ -1,10 +1,22 @@
 # Board devices and functions
 
+<!-- board-diagram:start -->
+## Graphical board overview
+
+[Board devices and interfaces diagram](https://github.com/DitroniX/PESB-Pi-Experimenter-Strip-Board/wiki/Board-Devices-and-Interfaces-Diagram) · [Board devices and functions](https://github.com/DitroniX/PESB-Pi-Experimenter-Strip-Board/wiki/Board-Devices-and-Functions)
+
+<a href="https://github.com/DitroniX/PESB-Pi-Experimenter-Strip-Board/blob/main/Datasheets%20and%20Information/Diagrams/pesb-Board-Devices-and-Interfaces-1.2504.102-r2.pdf" target="_blank" rel="noopener noreferrer">Printable PDF — PESB — A3 landscape</a>
+
+<a href="https://raw.githubusercontent.com/DitroniX/PESB-Pi-Experimenter-Strip-Board/main/Datasheets%20and%20Information/Diagrams/pesb-Board-Devices-and-Interfaces-1.2504.102-r2.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/PESB-Pi-Experimenter-Strip-Board/main/Datasheets%20and%20Information/Diagrams/pesb-Board-Devices-and-Interfaces-1.2504.102-r2.png" alt="PESB board devices and interfaces diagram" /></a>
+
+Click a diagram to open the full-size image in a new tab. The diagram page also provides vector artwork and the schematic-to-diagram coverage detail.
+<!-- board-diagram:end -->
+
 This is the canonical device reference for **PESB**. It explains what the main devices do and how firmware communicates with them. Code READMEs link here rather than maintaining another copy of the inventory.
 
 ## Hardware source and revision
 
-Hardware source: the project overview and board track/header illustrations. A component schematic revision is not applicable to the passive stripboard.
+Hardware source for the passive header and track diagram: **PESB STEM SDK 1.2504.102.sch**, revision **1.2504.102**.
 
 PESB is a passive prototyping board. There is no fixed onboard device inventory or board firmware beyond the header and tracks; the user-added circuit determines the drivers required.
 
