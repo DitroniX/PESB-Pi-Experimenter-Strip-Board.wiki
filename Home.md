@@ -1,11 +1,9 @@
-[Read the project updates](Updates).
-
 Welcome to the PESB-Pi-Experimenter-Strip-Board wiki!
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Files and documents](https://docs.ditronix.net/code/PESB-Pi-Experimenter-Strip-Board/) · [Board devices](https://docs.ditronix.net/projects/pesb/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/pesb/Schematic-Diagrams)
+[Files and documents](https://docs.ditronix.net/code/PESB-Pi-Experimenter-Strip-Board/) · [Board devices](https://docs.ditronix.net/projects/pesb/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/pesb/Schematic-Diagrams) · [Board updates](https://docs.ditronix.net/projects/pesb/Updates)
 <!-- /ditronix-guide-links -->
 
 **Overview**
